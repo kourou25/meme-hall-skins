@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 71,
-  "source": "f2b82f1c6a410d6c6042ae0030490ddd49722ac1",
+  "revision": 72,
+  "source": "a9fae1b5f2775c71e5d4495d0a3ed62790cc1bdc",
   "entries": [
     {
       "schemaVersion": 1,
@@ -57,6 +57,47 @@
           "type": "text/css",
           "bytes": 1818,
           "sha256": "9804f03d40adb32a5d80cc52483a58ca210daba20889e71aefc7fd2d30834fed"
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "dekaranger-oath",
+      "name": "五色执法誓言",
+      "author": "kourou25",
+      "github": "kourou25",
+      "license": "CSS 与矢量装饰为本次自制；角色图为依据投稿人提供参考生成的《特搜战队刑事连者》AI 同人素材。投稿人 kourou25 已确认本套素材可使用和再发布；角色及作品相关权利归原权利人。",
+      "permission": true,
+      "components": {
+        "bubble": {
+          "file": "assets/bubble.css",
+          "type": "text/css",
+          "bytes": 26282,
+          "sha256": "6080f65fc2e9a8d6bf78dd15456dda064c05a9ba7bd8b35538ccc28c909d8a05"
+        },
+        "title": {
+          "file": "assets/title.css",
+          "type": "text/css",
+          "bytes": 7431,
+          "sha256": "85be6fe29637ef525939be2d77e341516403079b095b041b0ec8de01af19824e"
+        },
+        "badge": {
+          "file": "assets/badge.css",
+          "type": "text/css",
+          "bytes": 8807,
+          "sha256": "a8e820312d2dfddf175c2352e8455b480965c782ef88b98e9a67df6530077c86"
+        },
+        "reply": {
+          "file": "assets/reply.css",
+          "type": "text/css",
+          "bytes": 1988,
+          "sha256": "662fae7ca3cecaf3f2549fbcc735b86713a317c4eeee3823f101adf1237265a5"
+        },
+        "frame": {
+          "file": "assets/frame.css",
+          "type": "text/css",
+          "bytes": 4948,
+          "sha256": "3de02249107372ff451f91d2a29a6f8b96a85300628fcdc5e1ca6483358b8c6a"
         }
       }
     },
