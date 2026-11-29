@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "dekaranger-oath",
+  "name": "五色执法誓言",
+  "author": "kourou25",
+  "github": "kourou25",
+  "license": "CSS 与矢量装饰为本次自制；角色图为依据投稿人提供参考生成的《特搜战队刑事连者》AI 同人素材。投稿人 kourou25 已确认本套素材可使用和再发布；角色及作品相关权利归原权利人。",
+  "permission": true,
+  "components": {
+    "bubble": {
+      "file": "assets/bubble.css"
+    },
+    "title": {
+      "file": "assets/title.css"
+    },
+    "badge": {
+      "file": "assets/badge.css"
+    },
+    "reply": {
+      "file": "assets/reply.css"
+    },
+    "frame": {
+      "file": "assets/frame.css"
+    }
+  }
+}
