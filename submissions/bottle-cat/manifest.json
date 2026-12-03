@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "bottle-cat",
+  "name": "黑猫守瓶",
+  "author": "Earthcat",
+  "github": "EarthRelig",
+  "license": "根据提供的酒瓶、黑猫瓶塞等参考素材改编；投稿人确认拥有使用、改编和公开再发布这些素材的权限。",
+  "permission": true,
+  "components": {
+    "bubble": {
+      "file": "assets/bubble.css"
+    },
+    "title": {
+      "file": "assets/title.css"
+    },
+    "badge": {
+      "file": "assets/badge.webp"
+    },
+    "reply": {
+      "file": "assets/reply.css"
+    },
+    "frame": {
+      "file": "assets/frame.webp"
+    }
+  }
+}
