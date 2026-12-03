@@ -1,0 +1,51 @@
+@keyframes mist-reply-in {
+  0% {
+    opacity: 0;
+    transform: translateY(7px) scale(.96, .9);
+    filter: blur(3px);
+  }
+  72% {
+    opacity: 1;
+    transform: translateY(-1px) scale(1.012, 1.035);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes mist-reply-glow {
+  0%, 100% {
+    box-shadow: 0 2px 8px rgba(39, 62, 98, .15);
+  }
+  50% {
+    box-shadow: 0 3px 12px rgba(203, 157, 87, .25);
+  }
+}
+
+:scope {
+  position: relative;
+  box-sizing: border-box;
+  min-height: 42px;
+  border-style: solid;
+  border-color: transparent;
+  padding: 7px 12px !important;
+  color: #29415f !important;
+  caret-color: #a57435;
+  filter: drop-shadow(0 2px 5px rgba(44, 65, 99, .15));
+  animation: mist-reply-in 700ms 90ms cubic-bezier(.2, .7, .2, 1) both,
+    mist-reply-glow 5s 790ms ease-in-out infinite;
+}
+
+[data-theme="dark"] :scope {
+  color: #314866 !important;
+  caret-color: #8a6030;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :scope {
+    animation: none;
+  }
+}
