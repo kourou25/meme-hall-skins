@@ -5,6 +5,7 @@
   --stub: #596784;
   --edge: #aab4ce;
   --mint: #88cfb6;
+  --mint-knot: #69ad97;
   --whisker: #e2eaf3;
   --rail-width: calc(100% - 44px);
   --flight: -48px;
@@ -41,11 +42,11 @@
   transform: rotate(-45deg);
   transform-origin: center 8px;
   background:
-    linear-gradient(12deg, transparent calc(50% - 1px), var(--whisker) 50%, transparent calc(50% + 1px)) 2px 15px / 10px 4px no-repeat,
-    linear-gradient(-12deg, transparent calc(50% - 1px), var(--whisker) 50%, transparent calc(50% + 1px)) 3px 20px / 9px 4px no-repeat,
-    linear-gradient(-12deg, transparent calc(50% - 1px), var(--whisker) 50%, transparent calc(50% + 1px)) 28px 15px / 10px 4px no-repeat,
-    linear-gradient(12deg, transparent calc(50% - 1px), var(--whisker) 50%, transparent calc(50% + 1px)) 28px 20px / 9px 4px no-repeat,
-    linear-gradient(var(--mint), var(--mint)) center 6px / 4px 4px no-repeat,
+    linear-gradient(12deg, transparent calc(50% - 1px), var(--whisker) 50%, transparent calc(50% + 1px)) 4px 15px / 8px 4px no-repeat,
+    linear-gradient(-12deg, transparent calc(50% - 1px), var(--whisker) 50%, transparent calc(50% + 1px)) 5px 20px / 7px 4px no-repeat,
+    linear-gradient(-12deg, transparent calc(50% - 1px), var(--whisker) 50%, transparent calc(50% + 1px)) 28px 15px / 8px 4px no-repeat,
+    linear-gradient(12deg, transparent calc(50% - 1px), var(--whisker) 50%, transparent calc(50% + 1px)) 28px 20px / 7px 4px no-repeat,
+    linear-gradient(var(--mint-knot), var(--mint-knot)) center 6px / 4px 4px no-repeat,
     conic-gradient(from 240deg at 100% 50%, var(--mint) 0 60deg, transparent 61deg) 12px 3px / 8px 10px no-repeat,
     conic-gradient(from 60deg at 0 50%, var(--mint) 0 60deg, transparent 61deg) 20px 3px / 8px 10px no-repeat,
     conic-gradient(from 142deg at calc(2px + var(--ear-fold)) var(--ear-fold), var(--stub) 0 43deg, transparent 44deg) 3px 0 / 15px 100% no-repeat,
@@ -121,7 +122,8 @@
   --paper: #292f4c;
   --stub: #536184;
   --edge: #677294;
-  --mint: #c0ffe0;
+  --mint: #91d8bd;
+  --mint-knot: #69b49b;
   --whisker: #d4dfef;
 }
 

@@ -16,7 +16,7 @@
   padding: 3px 24px 3px 25px !important;
   border: 1px solid var(--rim) !important;
   border-radius: 3px 9px 3px 9px !important;
-  background: var(--bow) right 3px center / 18px 16px no-repeat,
+  background: var(--bow) right 5px center / 16px 14px no-repeat,
     linear-gradient(110deg, var(--wing), var(--plate) 40%, var(--plate) 82%, var(--wing)) !important;
   color: #fff !important;
   /* 社区宿主填入整套名称；实际佩戴时显示这枚称号自己的名字。 */
