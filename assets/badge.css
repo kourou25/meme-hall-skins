@@ -1,0 +1,104 @@
+@keyframes mist-badge-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px) scale(.35, 1.16);
+    filter: blur(3px) brightness(1.2);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(2px) scale(1.08, .94);
+    filter: blur(0) brightness(1.05);
+  }
+  84% {
+    transform: translateY(-1px) scale(.98, 1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0) brightness(1);
+  }
+}
+
+@keyframes mist-badge-rock {
+  0%, 50%, 100% {
+    rotate: 0deg;
+  }
+  25% {
+    rotate: 5deg;
+  }
+  75% {
+    rotate: -5deg;
+  }
+}
+
+@keyframes mist-badge-amber {
+  0%, 100% {
+    opacity: .18;
+    transform: scale(.72);
+  }
+  46% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+  65% {
+    opacity: .5;
+    transform: scale(.95);
+  }
+}
+
+@keyframes mist-badge-ripple {
+  0% {
+    opacity: 0;
+    transform: scale(.15);
+  }
+  16% {
+    opacity: .9;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.28);
+  }
+}
+
+:scope {
+  position: relative;
+  display: inline-block;
+  box-sizing: border-box;
+  inline-size: 25px;
+  block-size: 35px;
+  vertical-align: middle;
+  transform-origin: 50% 12%;
+  filter: drop-shadow(0 2px 4px rgba(40, 59, 88, .26));
+  animation: mist-badge-in 860ms 120ms cubic-bezier(.22, .62, .27, 1) both,
+    mist-badge-rock 4s 980ms ease-in-out infinite backwards;
+}
+
+:scope::before {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, transparent 0 68%, #fff5d8 72%, #e7b45f 75%, transparent 82%);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 1.8px), #000 calc(100% - 1px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 1.8px), #000 calc(100% - 1px));
+  animation: mist-badge-rock 7s linear infinite;
+}
+
+:scope::after {
+  content: "";
+  position: absolute;
+  left: 36%;
+  top: 18%;
+  inline-size: 26%;
+  block-size: 14%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #fff 8%, #ffe5a5 38%, transparent 76%);
+  filter: drop-shadow(0 0 3px #e9aa49);
+  animation: mist-badge-amber 3.8s 980ms ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :scope, :scope::before, :scope::after {
+    animation: none;
+  }
+}
