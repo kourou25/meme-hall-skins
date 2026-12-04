@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 73,
-  "source": "b7a63da26f8ac3514941b32f848bbbc0f953174e",
+  "revision": 74,
+  "source": "c39a18642f7148b4bb203be10e95cdea92de4ad0",
   "entries": [
     {
       "schemaVersion": 1,
@@ -1091,20 +1091,28 @@
       "name": "星光票根",
       "author": "白鳥",
       "github": "shiratori3",
-      "license": "本套装的气泡、称号和内嵌图形均为本次投稿原创，授权尽欢社区使用、展示并随装扮目录再发布。",
+      "license": "本套装的气泡、称号、头像框和内嵌图形均为本次投稿原创，授权尽欢社区使用、展示并随装扮目录再发布。",
       "permission": true,
       "components": {
         "bubble": {
           "file": "assets/bubble.css",
           "type": "text/css",
-          "bytes": 6062,
-          "sha256": "0fb2ff5db882fe7cb0b2ee3f07fbf706f336725a3dbeddedcc1438b902b70dcf"
+          "bytes": 6118,
+          "sha256": "07e6981dea85421eb42bb27b0869e41fb7c48f84650435041b16214fb1cc8eec"
         },
         "title": {
           "file": "assets/title.css",
           "type": "text/css",
           "bytes": 2215,
-          "sha256": "91066279dcde75564b84a4f917a67e45ab35b2f138201a118c25234fdd731ebd"
+          "sha256": "f8af6013b6dfa9392f37be5d6feca2a90123b762d70aef8903bf21330a951242"
+        },
+        "frame": {
+          "file": "assets/frame.png",
+          "type": "image/png",
+          "width": 512,
+          "height": 512,
+          "bytes": 32748,
+          "sha256": "472c047a5b29cd241ea69337a8010956a75793a89658f9e441c62af5fafb7154"
         }
       }
     },
