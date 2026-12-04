@@ -25,3 +25,9 @@ test('拒绝脚本修改、跨套装修改和伪造提交',async()=>{assert.thro
 test('手动重查仍只允许合并到主分支',async()=>{const f=fake(),request=f.request;f.request=async p=>{const value=await request(p);if(p.endsWith('/pulls/2'))value.base.ref='other';return value};await assert.rejects(checkRemote(f),/目标分支/)})
 test('已合并的同一投稿可重新核验并恢复发布',async()=>{const f=fake(),request=f.request;f.request=async p=>{const value=await request(p);if(p.endsWith('/pulls/2'))Object.assign(value,{state:'closed',merged:true,merged_at:'2026-10-30T00:00:00Z',merge_commit_sha:'3'.repeat(40)});return value};assert.equal((await checkRemote(f)).merged,true)})
 test('已关闭未合并的投稿不能恢复',async()=>{const f=fake(),request=f.request;f.request=async p=>{const value=await request(p);if(p.endsWith('/pulls/2'))Object.assign(value,{state:'closed',merged:false});return value};await assert.rejects(checkRemote(f),/状态/ )})
+test('五件套各带图片和 CSS（共 11 个文件）可以投稿，再多一个就拒绝',()=>{
+ const pieces=['bubble','title','badge','reply','frame'].flatMap(p=>[`${p}.webp`,`${p}.css`]).map(f=>({filename:`submissions/mist-sea-glow/assets/${f}`}))
+ const full=[{filename:'submissions/mist-sea-glow/manifest.json'},...pieces]
+ assert.equal(full.length,11);assert.equal(submissionId(full),'mist-sea-glow')
+ assert.throws(()=>submissionId([...full,{filename:'submissions/mist-sea-glow/assets/bubble.png'}]),/数量无效/)
+})

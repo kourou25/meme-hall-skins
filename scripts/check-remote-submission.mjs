@@ -7,7 +7,7 @@ import {checkManifest} from './community-format.mjs'
 
 const pathPattern=/^submissions\/([a-z0-9][a-z0-9-]{2,47})\/(manifest\.json|assets\/(?:bubble|title|badge|reply|frame)\.(?:png|jpg|webp|css))$/
 export function submissionId(files){
- if(!Array.isArray(files)||!files.length||files.length>10)throw Error('投稿文件数量无效')
+ if(!Array.isArray(files)||!files.length||files.length>11)throw Error('投稿文件数量无效') // 1 个配置 + 最多 10 个素材（五件各一张图和一个 CSS）
  const ids=new Set()
  for(const item of files){const m=pathPattern.exec(item.filename||'');if(!m||item.status==='renamed')throw Error('投稿仅允许固定目录的配置和图片：'+item.filename);ids.add(m[1])}
  if(ids.size!==1)throw Error('一次投稿只能修改一个套装')
