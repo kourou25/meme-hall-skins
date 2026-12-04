@@ -1,30 +1,37 @@
 name: 社区装扮自动合并
+# GitHub 自 2026-12-02 起默认禁止公开仓库的 pull_request_target，复刻投稿会启动失败。
+# 改为：投稿检查跑完后（workflow_run）立刻处理，另有每 10 分钟一次的巡检兜底（首次投稿者的检查要等批准，巡检不必等）。
+# 全程只运行主分支上的可信程序；投稿内容经 GitHub API 读取和校验，不执行投稿里的任何代码。
 on:
-  pull_request_target:
-    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_run:
+    workflows: [装扮投稿检查]
+    types: [completed]
+  schedule:
+    - cron: '*/10 * * * *'
   workflow_dispatch:
     inputs:
       pr_number:
-        description: 需要重新检查的投稿编号
-        required: true
+        description: 需要重新检查的投稿编号（留空则巡检全部待处理投稿）
+        required: false
         type: string
 permissions:
   contents: write
   pull-requests: write
   actions: write
+  statuses: write
 concurrency:
-  group: community-submission-${{ github.event.pull_request.number || inputs.pr_number }}
+  group: community-submission-merge
   cancel-in-progress: false
 jobs:
   merge:
-    if: (github.event_name == 'pull_request_target' && github.event.pull_request.draft == false && github.event.pull_request.base.ref == 'main') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    if: github.repository == 'kourou25/meme-hall-skins' && (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'pull_request')
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: 获取可信检查程序
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          ref: main
           path: trusted
           fetch-depth: 0
           persist-credentials: false
@@ -32,32 +39,59 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci --prefix trusted
-      - name: 确定投稿版本
-        id: submission
+      - run: node --test trusted/tests/*.test.mjs
+      - name: 找出待处理的投稿
+        id: pick
         env:
           GH_TOKEN: ${{ github.token }}
-          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pr_number }}
-          EVENT_HEAD: ${{ github.event.pull_request.head.sha }}
+          EVENT: ${{ github.event_name }}
+          INPUT_PR: ${{ inputs.pr_number }}
+          RUN_HEAD: ${{ github.event.workflow_run.head_sha }}
         shell: bash
         run: |
           set -euo pipefail
-          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ ]] || { echo '投稿编号无效' >&2; exit 1; }
-          if [ -n "$EVENT_HEAD" ]; then head="$EVENT_HEAD"; else head=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER" --jq '.head.sha'); fi
-          [[ "$head" =~ ^[a-f0-9]{40}$ ]] || { echo '投稿版本无效' >&2; exit 1; }
-          echo "number=$PR_NUMBER" >> "$GITHUB_OUTPUT"
-          echo "head=$head" >> "$GITHUB_OUTPUT"
-      - name: 检查投稿
+          open=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&base=main&per_page=100" --jq '.[] | select(.draft == false) | "\(.number) \(.head.sha)"')
+          picked=""
+          if [ "$EVENT" = "workflow_dispatch" ] && [ -n "$INPUT_PR" ]; then
+            [[ "$INPUT_PR" =~ ^[1-9][0-9]*$ ]] || { echo '投稿编号无效' >&2; exit 1; }
+            head=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$INPUT_PR" --jq '.head.sha')
+            picked="$INPUT_PR $head"
+          elif [ "$EVENT" = "workflow_run" ]; then
+            [[ "$RUN_HEAD" =~ ^[a-f0-9]{40}$ ]] || exit 0
+            picked=$(echo "$open" | awk -v h="$RUN_HEAD" '$2 == h')
+          else
+            # 巡检：只处理当前版本还没有自动合并结论的投稿，失败的投稿要作者推送新版本才会重试
+            while read -r n h; do
+              [ -n "${n:-}" ] || continue
+              done=$(gh api "repos/$GITHUB_REPOSITORY/commits/$h/statuses?per_page=100" --jq '[.[] | select(.context == "社区装扮自动合并")] | length')
+              [ "$done" = "0" ] && picked+="$n $h"$'\n'
+            done <<< "$open"
+          fi
+          echo "$picked" | sed '/^$/d' > picked.txt
+          echo "待处理：$(wc -l < picked.txt) 个"; cat picked.txt
+      - name: 检查并合并
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          PR_NUMBER: ${{ steps.submission.outputs.number }}
-          HEAD_SHA: ${{ steps.submission.outputs.head }}
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
-          set -euo pipefail
-          node --test trusted/tests/*.test.mjs
-          node trusted/scripts/check-remote-submission.mjs
-      - name: 合并已检查的提交并启动目录发布
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          PR_NUMBER: ${{ steps.submission.outputs.number }}
-          HEAD_SHA: ${{ steps.submission.outputs.head }}
-        run: node trusted/scripts/merge-submission.mjs
+          set -uo pipefail
+          status() { gh api -X POST "repos/$GITHUB_REPOSITORY/statuses/$1" -f state="$2" -f context='社区装扮自动合并' \
+            -f description="$(printf '%s' "$3" | head -c 130)" -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >/dev/null || true; }
+          failed=0
+          while read -r PR_NUMBER HEAD_SHA; do
+            [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ && "$HEAD_SHA" =~ ^[a-f0-9]{40}$ ]] || continue
+            export PR_NUMBER HEAD_SHA
+            echo "::group::投稿 #$PR_NUMBER ($HEAD_SHA)"
+            status "$HEAD_SHA" pending '正在检查'
+            if out=$(node trusted/scripts/check-remote-submission.mjs 2>&1); then
+              echo "$out"
+              if out=$(node trusted/scripts/merge-submission.mjs 2>&1); then echo "$out"; status "$HEAD_SHA" success '已自动合并，目录发布已启动'
+              else echo "$out"; status "$HEAD_SHA" error "合并失败：$(echo "$out" | grep -m1 -E 'Error|失败' || echo "$out" | tail -1)"; failed=1; fi
+            else
+              echo "$out"; status "$HEAD_SHA" failure "未通过：$(echo "$out" | grep -m1 -oE 'Error: .*' | sed 's/^Error: //' || echo '检查失败')"
+            fi
+            echo "::endgroup::"
+          done < picked.txt
+          # 投稿本身不合格只记在投稿状态里；合并动作出错才让本次运行失败，交给异常提醒
+          exit $failed
