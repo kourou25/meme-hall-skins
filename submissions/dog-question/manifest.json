@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "dog-question",
+  "name": "(･_･？狗狗",
+  "author": "Earthcat",
+  "github": "EarthRelig",
+  "license": "基于投稿人提供的五张参考图制作；投稿人已确认有权使用所涉角色与美术素材并公开再发布本套装。",
+  "permission": true,
+  "components": {
+    "bubble": {
+      "file": "assets/bubble.css"
+    },
+    "badge": {
+      "file": "assets/badge.webp"
+    },
+    "title": {
+      "file": "assets/title.css"
+    },
+    "frame": {
+      "file": "assets/frame.png"
+    },
+    "reply": {
+      "file": "assets/reply.css"
+    }
+  }
+}
