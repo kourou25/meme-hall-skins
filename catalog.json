@@ -1,8 +1,53 @@
 {
   "schemaVersion": 1,
-  "revision": 72,
-  "source": "a9fae1b5f2775c71e5d4495d0a3ed62790cc1bdc",
+  "revision": 73,
+  "source": "b7a63da26f8ac3514941b32f848bbbc0f953174e",
   "entries": [
+    {
+      "schemaVersion": 1,
+      "id": "bottle-cat",
+      "name": "黑猫守瓶",
+      "author": "Earthcat",
+      "github": "earthrelig",
+      "license": "根据提供的酒瓶、黑猫瓶塞等参考素材改编；投稿人确认拥有使用、改编和公开再发布这些素材的权限。",
+      "permission": true,
+      "components": {
+        "bubble": {
+          "file": "assets/bubble.css",
+          "type": "text/css",
+          "bytes": 31901,
+          "sha256": "a6585092ca0c9deb9e174958adedb7af8ba4dea9e81af266a4dcf3315d1b88fd"
+        },
+        "title": {
+          "file": "assets/title.css",
+          "type": "text/css",
+          "bytes": 15255,
+          "sha256": "cf467552199024f7c8e960b7091b810f432a57aa5aacd21ab0757e86cf3a54a7"
+        },
+        "badge": {
+          "file": "assets/badge.webp",
+          "type": "image/webp",
+          "width": 272,
+          "height": 236,
+          "bytes": 55274,
+          "sha256": "11cb5f73b061de1bfb8259231a9ec2b09bb4a5fe3a2e38384fd7ddda3061b48d"
+        },
+        "reply": {
+          "file": "assets/reply.css",
+          "type": "text/css",
+          "bytes": 5375,
+          "sha256": "a87a006f0e06dc6ca5950ce99337e068c273128f19ac3bb548666305722b7aae"
+        },
+        "frame": {
+          "file": "assets/frame.webp",
+          "type": "image/webp",
+          "width": 329,
+          "height": 329,
+          "bytes": 70672,
+          "sha256": "e7e840b860f948e3e86efcb1990cb8bafeea610f57f878b736b57dd3048f685e"
+        }
+      }
+    },
     {
       "schemaVersion": 1,
       "id": "deep-think",
@@ -98,6 +143,51 @@
           "type": "text/css",
           "bytes": 4948,
           "sha256": "3de02249107372ff451f91d2a29a6f8b96a85300628fcdc5e1ca6483358b8c6a"
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "dog-question",
+      "name": "(･_･？狗狗",
+      "author": "Earthcat",
+      "github": "earthrelig",
+      "license": "基于投稿人提供的五张参考图制作；投稿人已确认有权使用所涉角色与美术素材并公开再发布本套装。",
+      "permission": true,
+      "components": {
+        "bubble": {
+          "file": "assets/bubble.css",
+          "type": "text/css",
+          "bytes": 30168,
+          "sha256": "da9294c5c46de242829b611c24fc2238d8d03bcefee253335cb6c8c774b1a4da"
+        },
+        "badge": {
+          "file": "assets/badge.webp",
+          "type": "image/webp",
+          "width": 145,
+          "height": 139,
+          "bytes": 6938,
+          "sha256": "b66c8648b140f4dd998516eaad8d48edd4af64523485e78959e39ab7b8175d37"
+        },
+        "title": {
+          "file": "assets/title.css",
+          "type": "text/css",
+          "bytes": 15474,
+          "sha256": "08d6f15183f23092074a9a1cb482998ed5a3c584e637d46b03dbb80d443ac6e2"
+        },
+        "frame": {
+          "file": "assets/frame.png",
+          "type": "image/png",
+          "width": 256,
+          "height": 256,
+          "bytes": 55874,
+          "sha256": "48bcabfbe8f4b455b7f4d88ef4421d565ceeb345d632d1a796f64c12e2f16a0b"
+        },
+        "reply": {
+          "file": "assets/reply.css",
+          "type": "text/css",
+          "bytes": 17114,
+          "sha256": "200ed72f7f198b43d6e7b5510db7c0417ce49bc156b1b6906435e0696d29e16a"
         }
       }
     },
