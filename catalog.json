@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 74,
-  "source": "c39a18642f7148b4bb203be10e95cdea92de4ad0",
+  "revision": 75,
+  "source": "bb10a187e12e7d292182086aa06706ed912171fb",
   "entries": [
     {
       "schemaVersion": 1,
@@ -730,6 +730,105 @@
           "type": "text/css",
           "bytes": 17183,
           "sha256": "2cd79f90b3e0950b6a515537dbac5401f0d13e5fceeda3270f7a340411cb04f3"
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "mist-sea-glow",
+      "name": "雾海拾光",
+      "author": "guomingxuan545-ux",
+      "github": "guomingxuan545-ux",
+      "license": "作者确认拥有原头像参考图及本套衍生装扮的使用与再发布权限。",
+      "permission": true,
+      "components": {
+        "bubble": {
+          "file": "assets/bubble.webp",
+          "slice": [
+            52,
+            64,
+            64,
+            64
+          ],
+          "style": {
+            "file": "assets/bubble.css",
+            "type": "text/css",
+            "bytes": 1380,
+            "sha256": "b928eed4d2532b525128fe32bf51a2bda679e1a49df6831f203304642150842c"
+          },
+          "type": "image/webp",
+          "width": 1050,
+          "height": 342,
+          "bytes": 56814,
+          "sha256": "5dc6fecf7780ff88b2cfb0f5e9c1dc9eaf600226361ed255e558fc06bdf3d9d8"
+        },
+        "title": {
+          "file": "assets/title.webp",
+          "slice": [
+            22,
+            58,
+            22,
+            58
+          ],
+          "style": {
+            "file": "assets/title.css",
+            "type": "text/css",
+            "bytes": 1416,
+            "sha256": "4b6fac60bda67c3368458a895dc67b17bd32158403c98c1f8e636729dcd9c004"
+          },
+          "type": "image/webp",
+          "width": 680,
+          "height": 167,
+          "bytes": 25272,
+          "sha256": "74e6afdd10c2ea8373631cc1b5aba5fc05352da3bd7473a005d9a39bcc4f7eec"
+        },
+        "badge": {
+          "file": "assets/badge.webp",
+          "style": {
+            "file": "assets/badge.css",
+            "type": "text/css",
+            "bytes": 2193,
+            "sha256": "0244482d5983b5fca048bc687dd05dca28114f348d6a17d6e3788de5227367aa"
+          },
+          "type": "image/webp",
+          "width": 245,
+          "height": 344,
+          "bytes": 24688,
+          "sha256": "a73258fe7d2967948e2c6ac92222986057a2da35b7bea63557199977677321b5"
+        },
+        "reply": {
+          "file": "assets/reply.webp",
+          "slice": [
+            24,
+            64,
+            24,
+            64
+          ],
+          "style": {
+            "file": "assets/reply.css",
+            "type": "text/css",
+            "bytes": 1041,
+            "sha256": "6ce9ab14325ba4dcd1d6f2b829b89ac22aeab0994879cdc11d3c7d433adbf46c"
+          },
+          "type": "image/webp",
+          "width": 1100,
+          "height": 191,
+          "bytes": 27952,
+          "sha256": "0c3c0ea218037deacb83c6c9931162bd82628a0e6befca6b75ed6b47bc8aa568"
+        },
+        "frame": {
+          "file": "assets/frame.webp",
+          "style": {
+            "file": "assets/frame.css",
+            "type": "text/css",
+            "bytes": 1168,
+            "sha256": "8daf905d6462880b234aa3b4916b02b8567892418c0c9332fe18186d4cf63ce7"
+          },
+          "type": "image/webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 58718,
+          "sha256": "4164264676d02a0c1d1602c499dc96d404c0197922537027379d8608e3085f42"
         }
       }
     },
