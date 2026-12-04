@@ -4,10 +4,11 @@
   "name": "星光票根",
   "author": "白鳥",
   "github": "shiratori3",
-  "license": "本套装的气泡、称号和内嵌图形均为本次投稿原创，授权尽欢社区使用、展示并随装扮目录再发布。",
+  "license": "本套装的气泡、称号、头像框和内嵌图形均为本次投稿原创，授权尽欢社区使用、展示并随装扮目录再发布。",
   "permission": true,
   "components": {
     "bubble": { "file": "assets/bubble.css" },
-    "title": { "file": "assets/title.css" }
+    "title": { "file": "assets/title.css" },
+    "frame": { "file": "assets/frame.png" }
   }
 }
