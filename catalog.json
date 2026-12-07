@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 75,
-  "source": "bb10a187e12e7d292182086aa06706ed912171fb",
+  "revision": 76,
+  "source": "5de917776a50a36b77a618b1566d288516897bb5",
   "entries": [
     {
       "schemaVersion": 1,
@@ -45,6 +45,31 @@
           "height": 329,
           "bytes": 70672,
           "sha256": "e7e840b860f948e3e86efcb1990cb8bafeea610f57f878b736b57dd3048f685e"
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "christmas-santa-hat",
+      "name": "圣诞帽",
+      "author": "超时空蚂蚁",
+      "github": "qwddkxs",
+      "license": "原创绘制的丝绒冬青铃铛圣诞帽与双层实时飘雪头像框，确认拥有使用和再发布权限。",
+      "permission": true,
+      "components": {
+        "frame": {
+          "file": "assets/frame.webp",
+          "style": {
+            "file": "assets/frame.css",
+            "type": "text/css",
+            "bytes": 2775,
+            "sha256": "2e60f4ea92fb828b5bf633954a028c26b2f5a90ebe9cceeeee623e5a35a1c85b"
+          },
+          "type": "image/webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 31652,
+          "sha256": "9463c8351209a46650577556229e9dcfa0d35491696a0995e98b72a87189e78d"
         }
       }
     },
