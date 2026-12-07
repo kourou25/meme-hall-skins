@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "christmas-santa-hat",
+  "name": "圣诞帽",
+  "author": "超时空蚂蚁",
+  "github": "qwddkxs",
+  "license": "原创绘制的丝绒冬青铃铛圣诞帽与双层实时飘雪头像框，确认拥有使用和再发布权限。",
+  "permission": true,
+  "components": {
+    "frame": {
+      "file": "assets/frame.webp",
+      "style": "assets/frame.css"
+    }
+  }
+}
