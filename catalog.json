@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 76,
-  "source": "5de917776a50a36b77a618b1566d288516897bb5",
+  "revision": 77,
+  "source": "a9e8d8131e9465f0fb33d500a3f8813bdfcbce3d",
   "entries": [
     {
       "schemaVersion": 1,
@@ -778,8 +778,8 @@
           "style": {
             "file": "assets/bubble.css",
             "type": "text/css",
-            "bytes": 1380,
-            "sha256": "b928eed4d2532b525128fe32bf51a2bda679e1a49df6831f203304642150842c"
+            "bytes": 1495,
+            "sha256": "40a7ad8895d8d55049043c3184d9546b308fe6f98e15223428091427006847ca"
           },
           "type": "image/webp",
           "width": 1050,
@@ -798,8 +798,8 @@
           "style": {
             "file": "assets/title.css",
             "type": "text/css",
-            "bytes": 1416,
-            "sha256": "4b6fac60bda67c3368458a895dc67b17bd32158403c98c1f8e636729dcd9c004"
+            "bytes": 1512,
+            "sha256": "c513d0f8d7f76f3fb455a5763ae1bbebe6906738f080460cced2e06f0914b126"
           },
           "type": "image/webp",
           "width": 680,
@@ -813,7 +813,7 @@
             "file": "assets/badge.css",
             "type": "text/css",
             "bytes": 2193,
-            "sha256": "0244482d5983b5fca048bc687dd05dca28114f348d6a17d6e3788de5227367aa"
+            "sha256": "1e95ab1ea6c649ebc00898161303a262b367c6c8cbe719d31b6e482c42d39983"
           },
           "type": "image/webp",
           "width": 245,
@@ -832,8 +832,8 @@
           "style": {
             "file": "assets/reply.css",
             "type": "text/css",
-            "bytes": 1041,
-            "sha256": "6ce9ab14325ba4dcd1d6f2b829b89ac22aeab0994879cdc11d3c7d433adbf46c"
+            "bytes": 1155,
+            "sha256": "0b4ebc291dee63e55d9579389b2ca0755190771d20fa0b47f60210dcf9bd8f7b"
           },
           "type": "image/webp",
           "width": 1100,
