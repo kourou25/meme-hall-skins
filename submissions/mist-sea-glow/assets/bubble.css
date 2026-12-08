@@ -39,11 +39,14 @@
   isolation: isolate;
   box-sizing: border-box;
   max-width: min(640px, 100%);
-  min-height: 42px;
+  min-height: 50px;
   border-style: solid;
   border-color: transparent;
-  padding: 3px 12px 5px 8px !important;
+  border-image-slice: 52 64 64 64 fill !important;
+  background-color: transparent !important;
+  padding: 7px 18px 9px 14px !important;
   color: #29415f !important;
+  font-size: 15px;
   line-height: 1.5;
   overflow-wrap: anywhere;
   filter: drop-shadow(0 3px 7px rgba(43, 68, 103, .20));

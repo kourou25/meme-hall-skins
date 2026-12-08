@@ -28,11 +28,14 @@
 :scope {
   position: relative;
   box-sizing: border-box;
-  min-height: 42px;
+  min-height: 54px;
   border-style: solid;
   border-color: transparent;
-  padding: 7px 12px !important;
+  border-image-slice: 24 64 24 64 fill !important;
+  background-color: transparent !important;
+  padding: 9px 16px !important;
   color: #29415f !important;
+  font-size: 14px;
   caret-color: #a57435;
   filter: drop-shadow(0 2px 5px rgba(44, 65, 99, .15));
   animation: mist-reply-in 700ms 90ms cubic-bezier(.2, .7, .2, 1) both,

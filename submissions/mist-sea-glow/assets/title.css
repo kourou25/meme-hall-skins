@@ -39,13 +39,15 @@
   display: inline-flex;
   align-items: center;
   box-sizing: border-box;
-  min-block-size: 22px;
+  min-block-size: 26px;
   margin: 0 4px;
-  padding: 2px 9px !important;
+  padding: 3px 11px !important;
   border-style: solid !important;
   border-color: transparent !important;
+  border-image-slice: 22 58 22 58 fill !important;
+  background-color: transparent !important;
   color: #29415f !important;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
   line-height: 1.3;
   filter: drop-shadow(0 2px 4px rgba(45, 65, 98, .20));
