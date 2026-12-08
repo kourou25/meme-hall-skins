@@ -64,8 +64,8 @@
   position: relative;
   display: inline-block;
   box-sizing: border-box;
-  inline-size: 25px;
-  block-size: 35px;
+  inline-size: 29px;
+  block-size: 40px;
   vertical-align: middle;
   transform-origin: 50% 12%;
   filter: drop-shadow(0 2px 4px rgba(40, 59, 88, .26));
