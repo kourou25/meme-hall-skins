@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 78,
-  "source": "b376d71483bcf643f687325071cce0ac698ee1ac",
+  "revision": 79,
+  "source": "23d465e6015c004e118d01c63abc4abfb1686184",
   "entries": [
     {
       "schemaVersion": 1,
@@ -623,6 +623,14 @@
           "type": "text/css",
           "bytes": 961,
           "sha256": "539b83f39c5c714e8a2b8307588dbf3d023362e7dddd3cc8e086894c6f96774c"
+        },
+        "frame": {
+          "file": "assets/frame.png",
+          "type": "image/png",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 824267,
+          "sha256": "c2488b5c385da68945eff605899e869081ed130f7b24a6ed6904387721dc0f92"
         }
       }
     },
