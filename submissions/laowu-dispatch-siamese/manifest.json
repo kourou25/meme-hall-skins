@@ -15,6 +15,9 @@
     },
     "badge": {
       "file": "assets/badge.css"
+    },
+    "frame": {
+      "file": "assets/frame.png"
     }
   }
 }
