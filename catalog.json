@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 86,
-  "source": "9387027aff89f11cc71a775985057546f6b5fde9",
+  "revision": 87,
+  "source": "c9d715f39bd887664b57f0a8f1a39182a39f30bb",
   "entries": [
     {
       "schemaVersion": 1,
@@ -388,6 +388,31 @@
           "type": "text/css",
           "bytes": 15736,
           "sha256": "89e0b9ca54c2ec94ef0ed8250a417624657e703b8cc73bd731eb7efaee8bc638"
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "higan-flower-wave",
+      "name": "彼岸花浪",
+      "author": "Earthcat",
+      "github": "earthrelig",
+      "license": "根据投稿人提供的彼岸花、绳结与流苏参考图制作。投稿人确认拥有使用及公开再发布权限，授权尽欢社区展示、佩戴和分发。",
+      "permission": true,
+      "components": {
+        "frame": {
+          "file": "assets/frame.webp",
+          "style": {
+            "file": "assets/frame.css",
+            "type": "text/css",
+            "bytes": 14288,
+            "sha256": "feb18cf4adc55f99e274cf0c0edc25ed0a9e771b74f5a1fff2c98f2ff7e511bd"
+          },
+          "type": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 801930,
+          "sha256": "e7f2c7551d1698906f09de5610c7b9c5a0ff52fbb11a271dbf559d1e3393bbf3"
         }
       }
     },
