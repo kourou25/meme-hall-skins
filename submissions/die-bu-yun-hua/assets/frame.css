@@ -1,0 +1,75 @@
+:scope::after {
+  inset: -32% !important;
+  background-size: 800% 800% !important;
+  background-position: 0 0;
+  animation: breeze 3s steps(1, end) both;
+}
+@keyframes breeze {
+  0%, 100% { background-position: 0% 0%; }
+  1.5625% { background-position: 14.28571% 0%; }
+  3.125% { background-position: 28.57143% 0%; }
+  4.6875% { background-position: 42.85714% 0%; }
+  6.25% { background-position: 57.14286% 0%; }
+  7.8125% { background-position: 71.42857% 0%; }
+  9.375% { background-position: 85.71429% 0%; }
+  10.9375% { background-position: 100% 0%; }
+  12.5% { background-position: 0% 14.28571%; }
+  14.0625% { background-position: 14.28571% 14.28571%; }
+  15.625% { background-position: 28.57143% 14.28571%; }
+  17.1875% { background-position: 42.85714% 14.28571%; }
+  18.75% { background-position: 57.14286% 14.28571%; }
+  20.3125% { background-position: 71.42857% 14.28571%; }
+  21.875% { background-position: 85.71429% 14.28571%; }
+  23.4375% { background-position: 100% 14.28571%; }
+  25% { background-position: 0% 28.57143%; }
+  26.5625% { background-position: 14.28571% 28.57143%; }
+  28.125% { background-position: 28.57143% 28.57143%; }
+  29.6875% { background-position: 42.85714% 28.57143%; }
+  31.25% { background-position: 57.14286% 28.57143%; }
+  32.8125% { background-position: 71.42857% 28.57143%; }
+  34.375% { background-position: 85.71429% 28.57143%; }
+  35.9375% { background-position: 100% 28.57143%; }
+  37.5% { background-position: 0% 42.85714%; }
+  39.0625% { background-position: 14.28571% 42.85714%; }
+  40.625% { background-position: 28.57143% 42.85714%; }
+  42.1875% { background-position: 42.85714% 42.85714%; }
+  43.75% { background-position: 57.14286% 42.85714%; }
+  45.3125% { background-position: 71.42857% 42.85714%; }
+  46.875% { background-position: 85.71429% 42.85714%; }
+  48.4375% { background-position: 100% 42.85714%; }
+  50% { background-position: 0% 57.14286%; }
+  51.5625% { background-position: 14.28571% 57.14286%; }
+  53.125% { background-position: 28.57143% 57.14286%; }
+  54.6875% { background-position: 42.85714% 57.14286%; }
+  56.25% { background-position: 57.14286% 57.14286%; }
+  57.8125% { background-position: 71.42857% 57.14286%; }
+  59.375% { background-position: 85.71429% 57.14286%; }
+  60.9375% { background-position: 100% 57.14286%; }
+  62.5% { background-position: 0% 71.42857%; }
+  64.0625% { background-position: 14.28571% 71.42857%; }
+  65.625% { background-position: 28.57143% 71.42857%; }
+  67.1875% { background-position: 42.85714% 71.42857%; }
+  68.75% { background-position: 57.14286% 71.42857%; }
+  70.3125% { background-position: 71.42857% 71.42857%; }
+  71.875% { background-position: 85.71429% 71.42857%; }
+  73.4375% { background-position: 100% 71.42857%; }
+  75% { background-position: 0% 85.71429%; }
+  76.5625% { background-position: 14.28571% 85.71429%; }
+  78.125% { background-position: 28.57143% 85.71429%; }
+  79.6875% { background-position: 42.85714% 85.71429%; }
+  81.25% { background-position: 57.14286% 85.71429%; }
+  82.8125% { background-position: 71.42857% 85.71429%; }
+  84.375% { background-position: 85.71429% 85.71429%; }
+  85.9375% { background-position: 100% 85.71429%; }
+  87.5% { background-position: 0% 100%; }
+  89.0625% { background-position: 14.28571% 100%; }
+  90.625% { background-position: 28.57143% 100%; }
+  92.1875% { background-position: 42.85714% 100%; }
+  93.75% { background-position: 57.14286% 100%; }
+  95.3125% { background-position: 71.42857% 100%; }
+  96.875% { background-position: 85.71429% 100%; }
+  98.4375% { background-position: 100% 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :scope::after { animation: none; background-position: 0 0 !important; }
+}
