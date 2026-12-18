@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "die-bu-yun-hua",
+  "name": "蝶步韵华",
+  "author": "Earthcat",
+  "github": "EarthRelig",
+  "license": "根据投稿人提供的蝶翼、羽饰与流苏参考图制作动态头像框，授权尽欢社区展示、佩戴和分发。",
+  "permission": true,
+  "components": {
+    "frame": { "file": "assets/frame.webp", "style": "assets/frame.css" }
+  }
+}
