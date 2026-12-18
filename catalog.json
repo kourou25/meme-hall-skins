@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 84,
-  "source": "aa1ab15086da15ac7d469c77f8878b74bb525078",
+  "revision": 85,
+  "source": "48b64431c7a3199d85a440f087036a3e31b12427",
   "entries": [
     {
       "schemaVersion": 1,
@@ -168,6 +168,31 @@
           "type": "text/css",
           "bytes": 4948,
           "sha256": "3de02249107372ff451f91d2a29a6f8b96a85300628fcdc5e1ca6483358b8c6a"
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "die-bu-yun-hua",
+      "name": "蝶步韵华",
+      "author": "Earthcat",
+      "github": "earthrelig",
+      "license": "根据投稿人提供的蝶翼、羽饰与流苏参考图制作动态头像框，授权尽欢社区展示、佩戴和分发。",
+      "permission": true,
+      "components": {
+        "frame": {
+          "file": "assets/frame.webp",
+          "style": {
+            "file": "assets/frame.css",
+            "type": "text/css",
+            "bytes": 3687,
+            "sha256": "9ae85685e83e3ce58fb960e9bc62e34f9e686874467eb126fe072579f54558cd"
+          },
+          "type": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 963038,
+          "sha256": "a1287086e0cf7a778d643193bdf47dae87b3a7f49cf150031388b912fa0a7af0"
         }
       }
     },
