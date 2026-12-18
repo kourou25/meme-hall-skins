@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "higan-flower-wave",
+  "name": "彼岸花浪",
+  "author": "Earthcat",
+  "github": "EarthRelig",
+  "license": "根据投稿人提供的彼岸花、绳结与流苏参考图制作。投稿人确认拥有使用及公开再发布权限，授权尽欢社区展示、佩戴和分发。",
+  "permission": true,
+  "components": {
+    "frame": { "file": "assets/frame.webp", "style": "assets/frame.css" }
+  }
+}
