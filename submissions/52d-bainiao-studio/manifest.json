@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "52d-bainiao-studio",
+  "name": "52D与白鸟的混乱私生活",
+  "author": "Earthcat",
+  "github": "EarthRelig",
+  "license": "头像框原画由投稿人 Earthcat 自行绘制，并基于原画制作动画。投稿人确认拥有素材使用及公开再发布权限，授权尽欢社区展示、佩戴和分发。",
+  "permission": true,
+  "components": {
+    "frame": {
+      "style": "assets/frame.css",
+      "file": "assets/frame.webp"
+    }
+  }
+}
