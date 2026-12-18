@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "junzi-mei-shu",
+  "name": "菌子没熟",
+  "author": "Earthcat",
+  "github": "EarthRelig",
+  "license": "基于视频素材改编，原片署名「CLOUD的创作笔记」。投稿人已确认本套素材的改编与公开再发布授权。",
+  "permission": true,
+  "components": {
+    "bubble": {
+      "file": "assets/bubble.css"
+    },
+    "title": {
+      "file": "assets/title.css"
+    },
+    "badge": {
+      "file": "assets/badge.css"
+    },
+    "reply": {
+      "file": "assets/reply.css"
+    },
+    "frame": {
+      "file": "assets/frame.css"
+    }
+  }
+}
