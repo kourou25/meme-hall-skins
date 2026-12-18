@@ -1,8 +1,33 @@
 {
   "schemaVersion": 1,
-  "revision": 87,
-  "source": "c9d715f39bd887664b57f0a8f1a39182a39f30bb",
+  "revision": 88,
+  "source": "42d881ffbc06430424e6a3512df489e32f6183c2",
   "entries": [
+    {
+      "schemaVersion": 1,
+      "id": "52d-bainiao-studio",
+      "name": "52D与白鸟的混乱私生活",
+      "author": "Earthcat",
+      "github": "earthrelig",
+      "license": "头像框原画由投稿人 Earthcat 自行绘制，并基于原画制作动画。投稿人确认拥有素材使用及公开再发布权限，授权尽欢社区展示、佩戴和分发。",
+      "permission": true,
+      "components": {
+        "frame": {
+          "file": "assets/frame.webp",
+          "style": {
+            "file": "assets/frame.css",
+            "type": "text/css",
+            "bytes": 20401,
+            "sha256": "6d35339e1da38ca44c793589eeede40e79caf0693c0cc64ef5570a43dbaad329"
+          },
+          "type": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 428854,
+          "sha256": "4f579239ac5607ec93d0fd265df40b520fca16984a100ca83bcc612b9f1b8c4e"
+        }
+      }
+    },
     {
       "schemaVersion": 1,
       "id": "bottle-cat",
