@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 80,
-  "source": "714235d30ed5ad19aa2f5a3d065a39a122fb1579",
+  "revision": 81,
+  "source": "60541cc531a5b8cc94d43b660698cea07ad4de67",
   "entries": [
     {
       "schemaVersion": 1,
@@ -378,32 +378,32 @@
         "bubble": {
           "file": "assets/bubble.css",
           "type": "text/css",
-          "bytes": 32481,
-          "sha256": "704bbdac1ba7571105642ec16fe8e131fb3db72b8990957cd1584026ba66088a"
+          "bytes": 32497,
+          "sha256": "c28419cbb535d72c2f5301c2b702fa41b17b91e77554171d970b3ed6efe7316f"
         },
         "title": {
           "file": "assets/title.css",
           "type": "text/css",
-          "bytes": 14735,
-          "sha256": "1a5339ab0f96fb1a23580e69c985fb437986fa0554860b86ec63a90b8634d544"
+          "bytes": 31591,
+          "sha256": "a3e9a46299ec9bfb0ea4f2eb01c3977bee8a3cb32c2262950d7df9673fe54cf0"
         },
         "badge": {
           "file": "assets/badge.css",
           "type": "text/css",
-          "bytes": 31903,
-          "sha256": "f1c12ee8d989ee665e0183b54cf5a65c9f772c2eb2b305c482f93113f8ea21da"
+          "bytes": 25985,
+          "sha256": "1274c871fad10785972e35e4a8459bcb3469c2020c9d539e4466cf990ac37703"
         },
         "reply": {
           "file": "assets/reply.css",
           "type": "text/css",
-          "bytes": 11163,
-          "sha256": "2195ae7db6920c45eb770b429c33715fa9c547b6b07782905be17093e3dcdac3"
+          "bytes": 30987,
+          "sha256": "23a7e7708f196cb9a2dd13459902965ac6e5f5bd6ae6c3548c96bf1347591250"
         },
         "frame": {
           "file": "assets/frame.css",
           "type": "text/css",
-          "bytes": 31371,
-          "sha256": "7437c60c2fa336099057adfa2418507c14e89a618c34113339630ac8ffe6ec2d"
+          "bytes": 31511,
+          "sha256": "f9499871df535c604e95f978dd92e2b4970e9ac8479ef8750809b28ef3cf1af3"
         }
       }
     },
