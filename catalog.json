@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 88,
-  "source": "42d881ffbc06430424e6a3512df489e32f6183c2",
+  "revision": 89,
+  "source": "66546a640f9c3b570fda94f5b5f8625fc411c99c",
   "entries": [
     {
       "schemaVersion": 1,
@@ -1441,6 +1441,31 @@
           "type": "text/css",
           "bytes": 3395,
           "sha256": "9b2e825a3c307dc3eb6e8fa949e8dfa5aa537ef9e67eebb8706339008ce120a7"
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "yun-she-sui-feng",
+      "name": "云蛇随风",
+      "author": "Earthcat",
+      "github": "earthrelig",
+      "license": "使用投稿人提供的白蛇与云纹头像框素材制作动态效果。投稿人确认拥有素材使用和公开再发布权限，授权尽欢社区展示、佩戴和分发。",
+      "permission": true,
+      "components": {
+        "frame": {
+          "file": "assets/frame.webp",
+          "style": {
+            "file": "assets/frame.css",
+            "type": "text/css",
+            "bytes": 31055,
+            "sha256": "20c183814d3585bd5e945a474caa5253ce249c5fb413ba5b901b0101eb5235ba"
+          },
+          "type": "image/webp",
+          "width": 1024,
+          "height": 1024,
+          "bytes": 196442,
+          "sha256": "3be5eace1c51d5936625882ba9b7b693b236878dd5bbc867b4f75e959a091281"
         }
       }
     },
