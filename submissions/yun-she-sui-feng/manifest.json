@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "yun-she-sui-feng",
+  "name": "云蛇随风",
+  "author": "Earthcat",
+  "github": "EarthRelig",
+  "license": "使用投稿人提供的白蛇与云纹头像框素材制作动态效果。投稿人确认拥有素材使用和公开再发布权限，授权尽欢社区展示、佩戴和分发。",
+  "permission": true,
+  "components": {
+    "frame": {
+      "file": "assets/frame.webp",
+      "style": "assets/frame.css"
+    }
+  }
+}
