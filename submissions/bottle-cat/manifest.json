@@ -20,7 +20,8 @@
       "file": "assets/reply.css"
     },
     "frame": {
-      "file": "assets/frame.webp"
+      "file": "assets/frame.webp",
+      "style": "assets/frame.css"
     }
   }
 }
