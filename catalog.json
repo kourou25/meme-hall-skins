@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 89,
-  "source": "66546a640f9c3b570fda94f5b5f8625fc411c99c",
+  "revision": 90,
+  "source": "4a8652f68eee490052a64b707e79cc41c943a662",
   "entries": [
     {
       "schemaVersion": 1,
@@ -65,11 +65,17 @@
         },
         "frame": {
           "file": "assets/frame.webp",
+          "style": {
+            "file": "assets/frame.css",
+            "type": "text/css",
+            "bytes": 21787,
+            "sha256": "a91fc537ca7900827f6234ad2eeb8e3682a87e867c439a9a3091dc9cf2262e0c"
+          },
           "type": "image/webp",
-          "width": 329,
-          "height": 329,
-          "bytes": 70672,
-          "sha256": "e7e840b860f948e3e86efcb1990cb8bafeea610f57f878b736b57dd3048f685e"
+          "width": 1024,
+          "height": 1024,
+          "bytes": 313146,
+          "sha256": "ebb18d33195ca7ba6c9f8c216197668397f7a8a21044f68bcd2739bcbcac3682"
         }
       }
     },
