@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 90,
-  "source": "4a8652f68eee490052a64b707e79cc41c943a662",
+  "revision": 91,
+  "source": "08920a534eff9c13c4f3a26dd42ff02e35772330",
   "entries": [
     {
       "schemaVersion": 1,
@@ -1425,8 +1425,8 @@
         "reply": {
           "file": "assets/reply.css",
           "type": "text/css",
-          "bytes": 16429,
-          "sha256": "aa993dda0ed0c98a2eea27d1c8aa244ea5739e17e9b1d4f67a85dac04675dcc7"
+          "bytes": 6487,
+          "sha256": "0968b8a5ac75a253f585b986c0e3ad1fa6732d4d0280a84dff29eec299fe1f66"
         },
         "frame": {
           "file": "assets/frame.png",
